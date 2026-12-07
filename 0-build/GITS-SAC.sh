@@ -8,10 +8,10 @@ MODEL_DIR="/thereminq-autoresearch/0-build"
 HOST="${HOST:-0.0.0.0}"
 PORT="${PORT:-9931}"
 
-# Qwen 3.8 nextgen Apex midrange model (split GGUF, 3 shards)
-MODEL_BASE="Qwen3.8-Flash-Next-UD-IQ4_XS"
-MODEL_PARTS=3
-MODEL_URL_BASE="https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/main/UD-IQ4_XS"
+# Qwen 4 nextgen model (split GGUF, 2 shards)
+MODEL_BASE="Qwen4-35B-A3B-UD-IQ3_XXS"
+MODEL_PARTS=2
+MODEL_URL_BASE="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/blob/main/UD-IQ3_XXS"
 
 # llama.cpp only needs shard 1 on -m; it resolves the rest from the same directory
 MODEL_FILE="$(printf '%s-%05d-of-%05d.gguf' "$MODEL_BASE" 1 "$MODEL_PARTS")"
