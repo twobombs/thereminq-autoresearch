@@ -139,7 +139,7 @@ SERVER_ARGS=(
     -ot "\.ffn_(gate|up|down)_exps\.=CPU"
     -c 131072 -np 1 -fa on -ctk f16 -ctv f16
     --no-context-shift -b 2048 -ub 512
-    -t "$GEN_THREADS" -tb "$BATCH_THREADS" --jinja --tools all
+    -t "$GEN_THREADS" -tb "$BATCH_THREADS" --jinja --tools all --allow-unauthenticated-tools
     --host "$HOST" --port "$PORT"
 )
 # optional: export LLAMA_API_KEY=... to require a key on the endpoint
